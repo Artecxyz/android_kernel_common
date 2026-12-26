@@ -1417,5 +1417,4 @@ CONFIG_PM_AUTOSLEEP=y
 CONFIG_BBG=y
 CONFIG_LSM="landlock,lockdown,yama,loadpin,safesetid,selinux,smack,tomoyo,apparmor,ipe,bpf,baseband_guard"
 CONFIG_LEDS_TRIGGER_BACKLIGHT_DRM=m
-# CONFIG_DEBUG_INFO_BTF_MODULES is not set
 # CONFIG_ARM_MEDIATEK_CPUFREQ_HW is not set
