@@ -2,8 +2,8 @@ RODIN_TREE := $(CURDIR)
 
 RODIN_JOBS := $(shell nproc)
 
-RODIN_CLANG_DIR := clang-r614150
-RODIN_RUST_DIR := rust-toolchain/linux-x86/1.98.1
+RODIN_CLANG_DIR ?= clang-r596125
+RODIN_RUST_DIR ?= rust-toolchain/linux-x86/1.91.1.p5
 export PATH := $(RODIN_TREE)/dwarves:$(RODIN_TREE)/../prebuilts/$(RODIN_RUST_DIR)/bin:$(RODIN_TREE)/../prebuilts/clang/host/linux-x86/$(RODIN_CLANG_DIR)/bin:$(PATH)
 export LIBCLANG_PATH := $(RODIN_TREE)/../prebuilts/clang/host/linux-x86/$(RODIN_CLANG_DIR)/lib
 

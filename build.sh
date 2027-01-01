@@ -27,13 +27,13 @@ DEVMOD_BRANCH=${DEVMOD_BRANCH:-bsp-rodin-c-oss}
 KMOD_REPO=${KMOD_REPO:-https://github.com/Artecxyz/android_vendor_mediatek_kernel_modules.git}
 KMOD_BRANCH=${KMOD_BRANCH:-bsp-rodin-c-oss}
 
-CLANG_VER=clang-r614150
+CLANG_VER=clang-r596125
 CLANG_REPO=https://android.googlesource.com/platform/prebuilts/clang/host/linux-x86
-CLANG_PIN=a83b2dbffadbe45e7ec16e68498723a1e418fa19
+CLANG_PIN=4a7d0a5e443c27d8f68fbd46abfab464e1355a69
 
-RUST_VER=1.98.1
+RUST_VER=1.91.1.p5
 RUST_REPO=https://android.googlesource.com/platform/prebuilts/rust-toolchain/linux-x86
-RUST_PIN=8c84d127f61700136e512aaf4a2732043936000c
+RUST_PIN=bd37566402c8fca6bededdd4932cd33cc4baa3ab
 
 BINDGEN_VER=0.73.2
 

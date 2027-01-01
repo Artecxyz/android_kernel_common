@@ -52,7 +52,7 @@ This kernel compiles the MT6899 and Xiaomi vendor driver stack as **loadable `.k
 
 ### Compiler & System Features
 
-- **Cortex-A725 tuning**: built with Android Clang `clang-r614150`, Android Rust `1.98.1`, and `bindgen-cli 0.73.2`
+- **Cortex-A725 tuning**: built with Android Clang `clang-r596125`, Android Rust `1.91.1.p5`, and `bindgen-cli 0.73.2`
 - **ZRAM full compression backends**: built-in LZ4 / LZ4HC / ZSTD / LZO / DEFLATE / 842 (default LZ4) with writeback and multi-comp support
 - **Networking & filesystems**: **TCP BBR** congestion control and **EROFS ZSTD** decompression support
 
@@ -106,7 +106,7 @@ cd kernel_common
 ./build.sh
 ```
 
-`./build.sh` checks host dependencies, fetches pinned Android Clang (`clang-r614150`), Rust (`1.98.1`), and `bindgen-cli` (`0.73.2`) into `../prebuilts/`, clones `android_kernel_device_modules` and `android_vendor_mediatek_kernel_modules`, compiles `Image.lz4` + stripped `.ko` modules, and verifies `depmod` output under `../rodin-618-dist/`. You can also run individual steps: `./build.sh tools`, `./build.sh sources`, `./build.sh kernel`, `./build.sh modules`, or `./build.sh clean`.
+`./build.sh` checks host dependencies, fetches pinned Android Clang (`clang-r596125`), Rust (`1.91.1.p5`), and `bindgen-cli` (`0.73.2`) into `../prebuilts/`, clones `android_kernel_device_modules` and `android_vendor_mediatek_kernel_modules`, compiles `Image.lz4` + stripped `.ko` modules, and verifies `depmod` output under `../rodin-618-dist/`. You can also run individual steps: `./build.sh tools`, `./build.sh sources`, `./build.sh kernel`, `./build.sh modules`, or `./build.sh clean`.
 
 ### Manual Build
 
@@ -118,9 +118,9 @@ cd kernel_common
   ```
   > `libdw-dev` is required: `CONFIG_RUST=y` + `CONFIG_MODVERSIONS=y` selects `CONFIG_GENDWARFKSYMS`, whose host tool `scripts/gendwarfksyms` links against elfutils headers and libraries.
 - **Prebuilt toolchains** (placed in sibling `../prebuilts/` matching `GNUmakefile`):
-  - Android Clang `clang-r614150` → `../prebuilts/clang/host/linux-x86/clang-r614150`
-  - Android Rust `1.98.1` → `../prebuilts/rust-toolchain/linux-x86/1.98.1`
-  - `bindgen-cli 0.73.2` (install using the prebuilt `cargo` with `LIBCLANG_PATH` set to the absolute path of `clang-r614150/lib`, then symlink `~/.cargo/bin/bindgen` into `../prebuilts/rust-toolchain/linux-x86/1.98.1/bin/bindgen`)
+  - Android Clang `clang-r596125` → `../prebuilts/clang/host/linux-x86/clang-r596125`
+  - Android Rust `1.91.1.p5` → `../prebuilts/rust-toolchain/linux-x86/1.91.1.p5`
+  - `bindgen-cli 0.73.2` (install using the prebuilt `cargo` with `LIBCLANG_PATH` set to the absolute path of `clang-r596125/lib`, then symlink `~/.cargo/bin/bindgen` into `../prebuilts/rust-toolchain/linux-x86/1.91.1.p5/bin/bindgen`)
 
 #### 2. Clone All 3 Repos & Build
 
